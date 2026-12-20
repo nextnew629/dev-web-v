@@ -1,0 +1,157 @@
+h1 {
+ color: #7b1f1f;
+ font-size: 40px;
+}
+body {
+ font-family: Arial, sans-serif;
+ color: #ffffff;
+ background-color: #ffffff;
+}
+h1, h2, h3, h4, h5, h6 {
+ color: #b41b1b;
+}
+
+.projet {
+ border: 2px solid #b41b1b;
+ border-radius: 10px;
+ padding: 20px;
+ margin-bottom: 20px;
+}
+#contact {
+ background-color: #ffffff;
+ padding: 24px;
+}
+header {
+ background-color: #ffffff  ;
+ padding: 10px;
+}
+nav a {
+ color: #b41b1b;
+ text-decoration: none;
+}
+p { color: #000000; }
+.important { color: #431010; }
+#intro { color: #913232; }
+body {
+ font-family: "Segoe UI", Arial, sans-serif;
+ font-size: 18px;
+ line-height: 1.5;
+}
+h1 { font-size: 40px; font-weight: 700; }
+.projet {
+ padding: 20px;
+ border: 2px solid #b41b1b;
+ margin-bottom: 20px;
+}
+.projet h3 {
+ margin-top: 0;
+}
+nav li {
+ display: inline-block;
+ margin-right: 20px;
+}
+.projet {
+ display: flex;
+ flex-direction: column;
+}
+.projet a {
+ margin-top: auto;
+}
+input {
+ color: #ffffff;
+}
+label {
+ color: #000000;
+}
+div {
+ color: #ffffff;
+}
+@layer forms {
+  .form-field {
+    position: relative;
+    display: grid;
+    gap: .5rem;
+    width: 100%;
+
+    > label,
+    > .form-label {
+      justify-self: start;
+      margin-bottom: 0;
+    }
+
+    &:has(> .check, > .radio, > .switch) {
+      grid-template-columns: auto 1fr;
+      column-gap: .5rem;
+      align-items: start;
+
+      > .check,
+      > .radio,
+      > .switch {
+        grid-column: 1;
+      }
+
+      > :not(.check, .radio, .switch) {
+        grid-column: 2;
+      }
+
+      > .form-label {
+        grid-column: 1 / -1;
+      }
+    }
+  }
+
+  .form-field-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-field-card {
+    position: relative;
+    padding: calc(var(--spacer) * .75);
+    cursor: pointer;
+    border: var(--border-width) solid transparent;
+    @include border-radius(var(--radius-7));
+
+    &:hover {
+      background-color: var(--bg-1);
+    }
+
+    &:has(:checked),
+    &:has([type="checkbox"]:indeterminate) {
+      background-color: var(--bg-1);
+      border-color: var(--border-color);
+    }
+
+    label::before {
+      position: absolute;
+      inset: 0;
+      content: "";
+    }
+  }
+
+  .form-group {
+    display: grid;
+    gap: .5rem;
+
+    > label,
+    > .form-label,
+    > legend {
+      justify-self: start;
+      margin-bottom: 0;
+    }
+  }
+}
+nav ul {
+ display: flex;
+ justify-content: flex-end;
+}
+p {
+ padding: 10px;
+}  
+p {
+ color: #000000;
+}
+fg-primary {
+ color: #7b1f1f;
+}
