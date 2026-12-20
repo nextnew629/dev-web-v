@@ -1,5 +1,5 @@
 h1 {
- color: #ff0000;
+ color: #7b1f1f;
  font-size: 40px;
 }
 body {
@@ -7,26 +7,26 @@ body {
  color: #ffffff;
  background-color: #ffffff;
 }
-h1, h2, h3 {
- color: #ff0000;
+h1, h2, h3, h4, h5, h6 {
+ color: #b41b1b;
 }
 
 .projet {
- border: 2px solid #ff0000;
+ border: 2px solid #b41b1b;
  border-radius: 10px;
  padding: 20px;
  margin-bottom: 20px;
 }
 #contact {
- background-color: #8f8888;
+ background-color: #ffffff;
  padding: 24px;
 }
 header {
- background-color: #ffffff;
+ background-color: #ffffff  ;
  padding: 10px;
 }
 nav a {
- color: #ff0000;
+ color: #b41b1b;
  text-decoration: none;
 }
 p { color: #000000; }
@@ -40,7 +40,7 @@ body {
 h1 { font-size: 40px; font-weight: 700; }
 .projet {
  padding: 20px;
- border: 2px solid #24619a;
+ border: 2px solid #b41b1b;
  margin-bottom: 20px;
 }
 .projet h3 {
@@ -152,4 +152,6 @@ p {
 p {
  color: #000000;
 }
-
+fg-primary {
+ color: #7b1f1f;
+}
